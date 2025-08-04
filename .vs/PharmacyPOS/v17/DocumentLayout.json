@@ -1,0 +1,606 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\mainpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\mainpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|c:\\users\\63995\\source\\repos\\pharmacypos\\pharmacypos\\adduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\adduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\mainpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\mainpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\mainpos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\mainpos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\adduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\adduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\viewuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\viewuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\viewproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\viewproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\transactionhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\transactionhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\admindashboard.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\admindashboard.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\transactionhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\transactionhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\viewuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\viewuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\viewproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\viewproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\mainpos.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\mainpos.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeuser.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeuser.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\viewproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\viewproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\viewproducts.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\viewproducts.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\adduser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\adduser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\adduser.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\adduser.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\addproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\addproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\removeproduct.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\removeproduct.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\addproduct.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\addproduct.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PharmacyPOS||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|C:\\Users\\63995\\source\\repos\\PharmacyPOS\\pharmacypos\\loginpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5760F0A7-C0C0-4B84-A063-8F181950E4B2}|PharmacyPOS\\PharmacyPOS.csproj|solutionrelative:pharmacypos\\loginpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPos.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\MainPos.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\MainPos.Designer.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAIwHkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T05:41:24.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPos.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\MainPos.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.cs",
+              "RelativeToolTip": "PharmacyPOS\\MainPos.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAQwKEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T04:29:44.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.cs",
+              "RelativeToolTip": "PharmacyPOS\\AdminDashboard.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAcwGgBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T10:59:37.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddUser.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddUser.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.cs",
+              "RelativeToolTip": "PharmacyPOS\\AddUser.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAgwIkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:56:08.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddProduct.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\AddProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T04:53:43.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddProduct.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddProduct.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.cs",
+              "RelativeToolTip": "PharmacyPOS\\AddProduct.cs",
+              "ViewState": "AgIAAJoBAAAAAAAAAADwv8YBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T05:07:41.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\LoginPage.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\LoginPage.cs",
+              "RelativeToolTip": "PharmacyPOS\\LoginPage.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAFSSwLYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T13:36:23.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T13:28:24.932Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\MainPos.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\MainPos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T23:14:51.636Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddUser.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.cs [Design]*",
+              "RelativeToolTip": "PharmacyPOS\\AddUser.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T01:51:37.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\LoginPage.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\LoginPage.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\LoginPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T13:07:05.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewUser.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\ViewUser.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewUser.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\ViewUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T06:11:22.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewProducts.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\ViewProducts.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\ViewProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:42:12.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransactionHistory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\TransactionHistory.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\TransactionHistory.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\TransactionHistory.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\TransactionHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:37:59.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RemoveUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveUser.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\RemoveUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:24:51.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RemoveProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveProduct.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.cs [Design]",
+              "RelativeToolTip": "PharmacyPOS\\RemoveProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:18:22.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminDashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AdminDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\AdminDashboard.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAIwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T11:28:58.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminDashboard.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AdminDashboard.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AdminDashboard.resx",
+              "RelativeToolTip": "PharmacyPOS\\AdminDashboard.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T19:14:52.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RemoveUser.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveUser.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.cs",
+              "RelativeToolTip": "PharmacyPOS\\RemoveUser.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:40:41.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RemoveProduct.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveProduct.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.cs",
+              "RelativeToolTip": "PharmacyPOS\\RemoveProduct.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAYwMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:23:13.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TransactionHistory.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\TransactionHistory.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\TransactionHistory.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\TransactionHistory.cs",
+              "RelativeToolTip": "PharmacyPOS\\TransactionHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:41:03.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ViewUser.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewUser.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\ViewUser.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewUser.cs",
+              "RelativeToolTip": "PharmacyPOS\\ViewUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T14:40:24.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ViewProducts.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\ViewProducts.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.cs",
+              "RelativeToolTip": "PharmacyPOS\\ViewProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:49:43.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ViewProducts.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\ViewProducts.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\ViewProducts.Designer.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAwwIwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T16:55:28.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PharmacyPOS",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\PharmacyPOS.csproj",
+              "RelativeDocumentMoniker": "PharmacyPOS\\PharmacyPOS.csproj",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\PharmacyPOS.csproj*",
+              "RelativeToolTip": "PharmacyPOS\\PharmacyPOS.csproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-09T19:09:09.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\Program.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\Program.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\Program.cs",
+              "RelativeToolTip": "PharmacyPOS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T19:13:42.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RemoveProduct.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveProduct.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.resx",
+              "RelativeToolTip": "PharmacyPOS\\RemoveProduct.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T19:14:52.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AddUser.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddUser.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.resx",
+              "RelativeToolTip": "PharmacyPOS\\AddUser.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T19:14:52.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddUser.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddUser.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddUser.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\AddUser.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T19:14:52.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RemoveUser.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveUser.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.resx",
+              "RelativeToolTip": "PharmacyPOS\\RemoveUser.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T19:14:52.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainPos.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\MainPos.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\MainPos.resx",
+              "RelativeToolTip": "PharmacyPOS\\MainPos.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T19:14:52.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RemoveUser.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveUser.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveUser.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\RemoveUser.Designer.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:02:49.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RemoveProduct.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\RemoveProduct.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\RemoveProduct.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\RemoveProduct.Designer.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAgwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T18:41:47.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ViewProducts.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\ViewProducts.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\ViewProducts.resx",
+              "RelativeToolTip": "PharmacyPOS\\ViewProducts.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T17:15:16.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddProduct.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddProduct.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\AddProduct.Designer.cs",
+              "ViewState": "AgIAAFwBAAAAAAAAAAAgwIIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T05:08:43.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddProduct.resx",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.resx",
+              "RelativeDocumentMoniker": "PharmacyPOS\\AddProduct.resx",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\AddProduct.resx",
+              "RelativeToolTip": "PharmacyPOS\\AddProduct.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-09T16:16:40.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\LoginPage.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacyPOS\\LoginPage.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\PharmacyPOS\\PharmacyPOS\\LoginPage.Designer.cs",
+              "RelativeToolTip": "PharmacyPOS\\LoginPage.Designer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAWwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:41:53.387Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
